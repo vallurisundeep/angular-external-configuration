@@ -1,0 +1,48 @@
+{
+    "runtime": {
+        "apiEndpoints": {
+            "users": "/users",
+            "products": "/products",
+            "orders": "/orders",
+            "auth": "/auth"
+        },
+        "timeouts": {
+            "api": 6000,
+            "auth": 12000
+        },
+        "retryAttempts": 4,
+        "themes": {
+            "default": "light",
+            "available": [
+                "light",
+                "dark",
+                "auto"
+            ]
+        },
+        "localization": {
+            "defaultLanguage": "en",
+            "supportedLanguages": [
+                "en",
+                "es",
+                "fr",
+                "de"
+            ]
+        }
+    },
+    "features": {
+        "maintenanceMode": false,
+        "showBetaBanner": true,
+        "enableAdvancedSearch": true,
+        "maxFileUploadSize": 20971520
+    },
+    "monitoring": {
+        "enablePerformanceTracking": true,
+        "enableErrorReporting": true,
+        "sampleRate": 0.5
+    },
+    "security": {
+        "enableCSP": true,
+        "sessionTimeout": 5400,
+        "maxLoginAttempts": 4
+    }
+}

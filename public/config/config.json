@@ -1,0 +1,9 @@
+{
+  "apiUrl": "https://api.example.com",
+  "featureFlagX": true,
+  "googleAnalyticsId": "UA-XXXXX-X",
+  "environment": "development",
+  "enableDebugMode": true,
+  "maxRetryAttempts": 3,
+  "timeout": 30000
+}

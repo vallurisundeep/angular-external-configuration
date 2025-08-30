@@ -1,0 +1,9 @@
+{
+  "apiUrl": "https://prod-api.example.com",
+  "featureFlagX": true,
+  "googleAnalyticsId": "UA-PROD-X",
+  "environment": "production",
+  "enableDebugMode": false,
+  "maxRetryAttempts": 3,
+  "timeout": 10000
+}

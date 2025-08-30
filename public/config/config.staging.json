@@ -1,0 +1,9 @@
+{
+  "apiUrl": "https://staging-api.example.com",
+  "featureFlagX": false,
+  "googleAnalyticsId": "UA-STAGING-X",
+  "environment": "staging",
+  "enableDebugMode": false,
+  "maxRetryAttempts": 5,
+  "timeout": 15000
+}

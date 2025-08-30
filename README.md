@@ -1,13 +1,30 @@
-# AngularEnvExample
+# Angular External Configuration Demo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+This project demonstrates how to implement external configuration management in Angular applications, eliminating the need for multiple environment files and enabling dynamic configuration loading at runtime.
 
-## Development server
+## 🚀 Features
 
-To start a local development server, run:
+- **No Environment Files**: Eliminates the need for separate `environment.ts` files
+- **Dynamic Configuration**: Loads configuration from external JSON files at runtime
+- **Multiple Detection Strategies**: Auto-detects environment based on hostname, URL parameters, or manual selection
+- **Fallback Support**: Provides default configuration if external files fail to load
+- **Type Safety**: Full TypeScript support with interfaces
+- **Service Integration**: Examples of how to use configuration in services
+- **Feature Flags**: Built-in feature flag system
+- **Easy Deployment**: Simply update JSON files without rebuilding the app
+
+## 🔧 Development
+
+### Running the Application
 
 ```bash
-ng serve
+# Install dependencies
+npm install
+
+# Start development server
+npm start
+
+# The app will be available at http://localhost:4200
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
